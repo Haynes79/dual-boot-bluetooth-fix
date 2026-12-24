@@ -49,8 +49,8 @@ sudo python3 bt_key_sync.py --dry-run
 - Each Linux file is backed up beside the original before it is changed.
 - Your keys are never shown or sent anywhere.
 - Bluetooth LE devices, such as some mice and keyboards, are not supported.
-- **Status:** key reading is tested on a dummy Windows registry file. The full
-  process has not been confirmed on a real Linux system yet.
+- **Status:** confirmed working on a real Windows and Linux dual-boot PC with
+  Bluetooth earbuds.
 
 ## License
 
